@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>birthday letter</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for romantic typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- The Gift Box Screen -->
+    <div id="gift-screen">
+        <div class="gift-content">
+            <h2>For My Beautiful and Sweet Girl Chellie... </h2>
+            <div class="gift-box" onclick="openGift()">
+                🎁
+            </div>
+            <p class="pulse-text">Tap to open</p>
+        </div>
+    </div>
+
+    <!-- The Hidden Birthday Page -->
+    <div id="main-content" class="hidden">
+        
+        <!-- Floating hearts container -->
+        <div id="hearts-container"></div>
+
+        <header>
+            <h1 class="glow">Happy Birthday, Michelle!!!</h1>
+        </header>
+
+        <section class="letter-section">
+            <div class="letter-paper">
+                <p id="typewriter-text"></p>
+            </div>
+        </section>
+
+        <section class="memory-lane">
+            <h3>Album</h3>
+            <p>...</p>
+            
+            <div class="photo-grid">
+                <!-- Replace 'photo1.jpg' with your actual image files -->
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/ead7a961-d18a-4769-bb2e-1424f609f481.jpg" alt="Us">
+                    <div class="caption">in-ai mo yung pic satin ni jai pero halata padin</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/b9ebcfa5-fc74-4ac1-a15b-7f8f73feb62c.jpg" alt="Us">
+                    <div class="caption">madalas na tayo mag date</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/f3e1bc79-6820-4d3f-80f2-a599ee7be4f2.jpg" alt="Us">
+                    <div class="caption">first holding hands natin kilig na kilig ka</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/f10248c2-2472-4ef0-a274-5421c028d5d2.jpg" alt="Us">
+                    <div class="caption">kinikilig ako sa kiss mo</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/42dbd5ec-7129-4b41-a882-d66838c19712.jpg" alt="Us">
+                    <div class="caption">bumili ka keychain para couple tayo</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/e49f0701-0814-478b-ad62-84d07d43b777.jpg" alt="Us">
+                    <div class="caption">pagtapos kita ipakilala sa bahay</div>
+                </div>    
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/31927421-0d4b-4c11-a421-211b87f6481a.jpg" alt="Us">
+                    <div class="caption">panahong bahay pa nila gedeon tambayan natin</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_2537.jpg" alt="Us">
+                    <div class="caption">sabi mo mga anak mo</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_1130.jpg" alt="Us">
+                    <div class="caption">sinabihan mokong bading</div>
+                </div>    
+                 <div class="photo-card">
+                    <img src="jpegmini_optimized/4ccfcaf6-b541-4ad6-b157-5e28a06a3df9.jpg" alt="Us">
+                    <div class="caption">panahong lagi pa'kong may kiss</div>
+                </div>    
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/f9648902-96a2-451a-ad3f-ad1f878736c0.jpg" alt="Us">
+                    <div class="caption">habang nag aantay tayo kay tito kasi papakilala mo na ako</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/d2d27953-75f0-43d1-8c5e-5650d2c9b4b4.jpg" alt="Us">
+                    <div class="caption">patago pa pag pumupunta ka</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/743836fd-b78a-4468-8527-6a5bc4d42257.jpg" alt="Us">
+                    <div class="caption">ginawang phone stand yung muka</div>
+                </div>
+                 <div class="photo-card">
+                    <img src="jpegmini_optimized/25ff8741-12eb-43bb-bccf-a4c67514a1e6.jpg" alt="Us">
+                    <div class="caption">sinagot mo na ako</div>
+                </div>    
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/45b43fcb-0d04-4db9-aebb-f6841a34b101.jpg" alt="Us">
+                    <div class="caption">bagsak pareho e</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/7eac9412-5442-437d-812e-06eba30e209f.jpg" alt="Us">
+                    <div class="caption">first monthsary sa horror house</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/a94e2ecd-3be1-403c-81ed-5129e0a0f986.jpg" alt="Us">
+                    <div class="caption">first photo booth</div>
+                </div>
+                 <div class="photo-card">
+                    <img src="jpegmini_optimized/5e3717f5-d87f-4255-9993-138d0bf9c49f.jpg" alt="Us">
+                    <div class="caption">ginawa mong armaligth si via oh</div>
+                </div>    
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/2185e5fd-e815-4de6-803a-d59c91733b12.jpg" alt="Us">
+                    <div class="caption">eto pa,tinuturuan mo pa</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_20251105_224122_599.jpg" alt="Us">
+                    <div class="caption">hand made keychain with full of love</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_1426.jpg" alt="Us">
+                    <div class="caption">hand made flower boquet naman nung 3rd monthsarry natin</div>
+                </div>
+                 <div class="photo-card">
+                    <img src="jpegmini_optimized/b377adce-26a5-4d71-8272-4560803c586d.jpg" alt="Us">
+                    <div class="caption">Abroad yarn</div>
+                </div>    
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/8a649831-21ad-4ce7-b615-abc093500036.jpg" alt="Us">
+                    <div class="caption">nung iniwan moko para mag ibang bansa</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_1471.jpg" alt="Us">
+                    <div class="caption">palakihan maskels </div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/30EA51C2-9F3F-450F-8459-E62ACF7E52D0.jpg" alt="Us">
+                    <div class="caption">ginawa mo akong pedo</div>
+                </div>
+                 <div class="photo-card">
+                    <img src="jpegmini_optimized/e529e335-4dbc-4d08-9d06-61cc4cc6081f.jpg" alt="Us">
+                    <div class="caption">nawawalang bata HAHAHA</div>
+                </div>    
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_3971.jpg" alt="Us">
+                    <div class="caption">tinuruan mo'ko mamakyu</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_9737.jpg" alt="Us">
+                    <div class="caption">unang date natin na hindi sa navotas</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_9740.jpg" alt="Us">
+                    <div class="caption">nagpa picture ka sakin tapos sabi mo pangit</div>
+                </div>
+                 <div class="photo-card ">
+                    <img src="jpegmini_optimized/IMG_4574.jpg" alt="Us">
+                    <div class="caption">Hand made ulit nung 6th monthsarry</div>
+                </div>    
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_4578.jpg" alt="Us">
+                    <div class="caption">Favorite smile</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_4321.jpg" alt="Us">
+                    <div class="caption">First Christmas natin</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_3056.jpg" alt="Us">
+                    <div class="caption">First New Year</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_3310.jpg" alt="Us">
+                    <div class="caption">BADING</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_4533.jpg" alt="Us">
+                    <div class="caption">Sarap, kiss</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/aca83424-4076-4eae-bfa2-ccaf27aa8370.jpg" alt="Us">
+                    <div class="caption">my favorite</div>
+                </div>
+                <div class="photo-card">
+                    <img src="jpegmini_optimized/IMG_3056.jpg" alt="Us">
+                    <div class="caption">First New Year</div>
+                </div>
+                
+            </div>
+        </section>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
